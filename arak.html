@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Szolgáltatások és Árak – Sajó Autószerviz</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .price-column {
+            font-weight: 600;
+            color: #1d4ed8;
+            white-space: nowrap;
+        }
+    </style>
+</head>
+<body>
+
+    <header id="header">
+        <h1>Sajó Autószerviz</h1>
+        <p>Tájékoztató munkadíjak és szervizcsomagok</p>
+        <nav id="menu">
+            <ul>
+                <li><a href="index.html">Főoldal</a></li>
+                <li><a href="arak.html" class="active">Szolgáltatások &amp; Árak</a></li>
+                <li><a href="folyamat.html">Szervizmenet</a></li>
+                <li><a href="idopont.html">Időpontfoglalás</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="content">
+        <h2 class="title">Szolgáltatási árlista</h2>
+        <p>Az alábbi táblázat a leggyakoribb szerviz- és kozmetikai munkadíjakat tartalmazza személyautókra.</p>
+
+        <table class="table" id="priceTable">
+            <thead>
+                <tr>
+                    <th>Szolgáltatás</th>
+                    <th>Időtartam</th>
+                    <th>Leírás</th>
+                    <th>Munkadíj</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Olajcsere és szűrők cseréje</strong></td>
+                    <td>1 óra</td>
+                    <td>Motorolaj, olajszűrő, levegő- és pollenszűrő cseréje, szervizintervallum nullázása</td>
+                    <td class="price-column">18 000 Ft</td>
+                </tr>
+                <tr>
+                    <td><strong>Számítógépes diagnosztika</strong></td>
+                    <td>45 perc</td>
+                    <td>Teljes hibakód-kiolvasás, élő szenzoradatok ellenőrzése és jegyzőkönyv</td>
+                    <td class="price-column">12 000 Ft</td>
+                </tr>
+                <tr>
+                    <td><strong>Első vagy hátsó fékcsere</strong></td>
+                    <td>2 óra</td>
+                    <td>Féktárcsák és fékbetétek cseréje, féknyereg tisztítása és kenése</td>
+                    <td class="price-column">24 000 Ft</td>
+                </tr>
+                <tr>
+                    <td><strong>Műszaki vizsgára felkészítés</strong></td>
+                    <td>1,5 óra</td>
+                    <td>Fékhatás, futómű, világítás és folyadékszintek teljes átvizsgálása</td>
+                    <td class="price-column">15 000 Ft</td>
+                </tr>
+                <tr>
+                    <td><strong>Teljes külső-belső autókozmetika</strong></td>
+                    <td>3 óra</td>
+                    <td>Kézi mosás, viaszolás, belső porszívózás, műanyagápolás és ablaktisztítás</td>
+                    <td class="price-column">22 000 Ft</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="4">Időszakos olajcsere mellé a számítógépes hibakód-kiolvasást díjmentesen elvégezzük.</td>
+                </tr>
+            </tfoot>
+        </table>
+
+        <div class="grid">
+            <div class="card">
+                <img src="images/szerviz.jpg" alt="Szerviz csomag">
+                <h3>Mit tartalmaz az átvizsgálás?</h3>
+                <ul class="bullet-list">
+                    <li>Futómű és kormányösszekötők ellenőrzése</li>
+                    <li>Fékfolyadék forráspont és fékbetét vastagság mérése</li>
+                    <li>Akkumulátor és generátor töltés vizsgálata</li>
+                    <li>Hűtőfolyadék fagyállóságának ellenőrzése</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <img src="images/kozmetika.jpg" alt="Autókozmetika">
+                <h3>Kozmetikai extrák</h3>
+                <ul class="bullet-list">
+                    <li>Üléskárpit mélytisztítás</li>
+                    <li>Ózonos utastér-fertőtlenítés</li>
+                    <li>Fényszóró polírozás és védőlakkozás</li>
+                    <li>Féknyereg festés egyedi színben</li>
+                </ul>
+                <p style="margin-top: 10px;"><a href="idopont.html" class="btn btn-blue">Időpontot foglalok</a></p>
+            </div>
+        </div>
+    </main>
+
+    <footer id="footer">
+        <p>&copy; 2026 Sajó Autószerviz | <a href="index.html" style="color: #93c5fd;">Vissza a főoldalra</a></p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

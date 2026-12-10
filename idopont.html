@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Időpontfoglalás – Sajó Autószerviz</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .required {
+            color: #dc2626;
+            font-weight: bold;
+        }
+        .info-box {
+            background-color: #eff6ff;
+            border: 1px solid #bfdbfe;
+            padding: 10px 14px;
+            border-radius: 6px;
+            margin-bottom: 18px;
+            font-size: 0.94rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header id="header">
+        <h1>Sajó Autószerviz</h1>
+        <p>Online időpontfoglalás szervizre vagy autókozmetikára</p>
+        <nav id="menu">
+            <ul>
+                <li><a href="index.html">Főoldal</a></li>
+                <li><a href="arak.html">Szolgáltatások &amp; Árak</a></li>
+                <li><a href="folyamat.html">Szervizmenet</a></li>
+                <li><a href="idopont.html" class="active">Időpontfoglalás</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="content">
+        <h2 class="title">Időpontfoglalás</h2>
+        <div class="info-box">
+            A <span class="required">*</span>-gal jelölt mezők kitöltése kötelező. Hibás vagy hiányzó adat esetén a mezőt piros kerettel jelöljük.
+        </div>
+
+        <form id="appointmentForm" novalidate>
+            <fieldset>
+                <legend>1. Ügyfél és autó adatai</legend>
+
+                <div class="field-group">
+                    <label for="name" class="field-label">Teljes név <span class="required">*</span></label>
+                    <input type="text" id="name" name="name" placeholder="Pl. Kovács János">
+                    <span class="error-message" id="errorName"></span>
+                </div>
+
+                <div class="field-group">
+                    <label for="email" class="field-label">E-mail cím <span class="required">*</span></label>
+                    <input type="email" id="email" name="email" placeholder="Pl. janos.kovacs@pelda.hu">
+                    <span class="error-message" id="errorEmail"></span>
+                </div>
+
+                <div class="field-group">
+                    <label for="car" class="field-label">Autó típusa és évjárata <span class="required">*</span></label>
+                    <input type="text" id="car" name="car" placeholder="Pl. Audi A4 2.0 TDI (2017)">
+                    <span class="error-message" id="errorCar"></span>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>2. Választott szolgáltatás</legend>
+
+                <div class="field-group">
+                    <label class="field-label">Fő szolgáltatás <span class="required">*</span></label>
+                    <div class="option-row" id="serviceGroup">
+                        <label><input type="radio" name="service" value="Időszakos szerviz"> Időszakos szerviz</label>
+                        <label><input type="radio" name="service" value="Diagnosztika"> Diagnosztika</label>
+                        <label><input type="radio" name="service" value="Autókozmetika"> Autókozmetika</label>
+                    </div>
+                    <span class="error-message" id="errorService"></span>
+                </div>
+
+                <div class="field-group">
+                    <label class="field-label">Kiegészítő kérések (legalább 1 kötelező) <span class="required">*</span></label>
+                    <div class="option-row" id="extrasGroup">
+                        <label><input type="checkbox" name="extras" value="Olajcsere"> Olaj- és szűrőcsere</label>
+                        <label><input type="checkbox" name="extras" value="Fékellenőrzés"> Fék- és futómű ellenőrzés</label>
+                        <label><input type="checkbox" name="extras" value="Belső tisztítás"> Belső takarítás</label>
+                    </div>
+                    <span class="error-message" id="errorExtras"></span>
+                </div>
+
+                <div class="field-group">
+                    <label for="colorPicker" class="field-label">Féknyereg festés / javítófesték színe</label>
+                    <input type="color" id="colorPicker" name="color" value="#2563eb">
+                    <span id="colorPreview">#2563EB</span>
+                </div>
+
+                <div class="field-group">
+                    <label for="date" class="field-label">Kívánt dátum <span class="required">*</span></label>
+                    <input type="date" id="date" name="date">
+                    <span class="error-message" id="errorDate"></span>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>3. Megjegyzés és elfogadás</legend>
+
+                <div class="field-group">
+                    <label for="note" class="field-label">Hibajelenség vagy kérés leírása (min. 10 karakter) <span class="required">*</span></label>
+                    <textarea id="note" name="note" rows="4" placeholder="Írd le röviden, milyen munkát szeretnél kérni..."></textarea>
+                    <span class="error-message" id="errorNote"></span>
+                </div>
+
+                <div class="field-group">
+                    <label style="cursor: pointer;">
+                        <input type="checkbox" id="terms" name="terms"> Elfogadom az adatkezelési tájékoztatót. <span class="required">*</span>
+                    </label>
+                    <span class="error-message" id="errorTerms"></span>
+                </div>
+            </fieldset>
+
+            <div>
+                <button type="submit" id="submitBtn" class="btn btn-blue">Időpont elküldése</button>
+                <button type="reset" id="resetBtn" class="btn btn-gray">Mezők törlése</button>
+            </div>
+
+            <div id="successMessage" class="success-message"></div>
+        </form>
+    </main>
+
+    <footer id="footer">
+        <p>&copy; 2026 Sajó Autószerviz – 3527 Miskolc, Sajószigeti út 14.</p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

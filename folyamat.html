@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Szervizmenet – Sajó Autószerviz</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        #tipBox {
+            display: none;
+            background-color: #f8fafc;
+            border: 1px solid #cbd5e1;
+            padding: 14px;
+            border-radius: 6px;
+            margin-top: 12px;
+        }
+        .process-frame {
+            width: 100%;
+            background-color: #e2e8f0;
+            border-radius: 6px;
+            overflow: hidden;
+            margin-top: 12px;
+        }
+        #processBar {
+            width: 16.6%;
+            height: 28px;
+            background-color: #2563eb;
+            color: #ffffff;
+            text-align: center;
+            line-height: 28px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        #statusDescription {
+            margin-top: 8px;
+            font-size: 0.92rem;
+            color: #334155;
+        }
+    </style>
+</head>
+<body>
+
+    <header id="header">
+        <h1>Sajó Autószerviz</h1>
+        <p>Hogyan zajlik nálunk a javítás és az átvizsgálás?</p>
+        <nav id="menu">
+            <ul>
+                <li><a href="index.html">Főoldal</a></li>
+                <li><a href="arak.html">Szolgáltatások &amp; Árak</a></li>
+                <li><a href="folyamat.html" class="active">Szervizmenet</a></li>
+                <li><a href="idopont.html">Időpontfoglalás</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="content">
+        <div class="grid">
+            <div class="card">
+                <img src="images/diagnosztika.jpg" alt="Diagnosztika">
+                <h3>Mit érdemes magaddal hozni?</h3>
+                <ul class="bullet-list">
+                    <li>Forgalmi engedély az alvázszám szerinti alkatrész-kereséshez</li>
+                    <li>Szervizkönyv vagy korábbi javítási számlák</li>
+                    <li>Kerékőr kulcs (ha van az autón)</li>
+                    <li>Pótkulcs hosszabb javítás esetén</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>A szervizelés lépései</h3>
+                <ol class="numbered-list" id="serviceSteps">
+                    <li class="active-step">Előzetes időpont-egyeztetés online vagy telefonon.</li>
+                    <li>Helyszíni állapotfelmérés és hibakód-kiolvasás az érkezéskor.</li>
+                    <li>Pontos árajánlat és várható elkészülési idő egyeztetése.</li>
+                    <li>A jóváhagyott javítások és alkatrészcserék elvégzése.</li>
+                    <li>Próbaút és műszeres ellenőrzés a munka befejezése után.</li>
+                    <li>Átadás, számla és szerviz-igazolás kiállítása.</li>
+                </ol>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Szervizfolyamat követése és karbantartási tippek</h3>
+            <p>Kattints a <strong>Következő fázis</strong> gombra, és nézd meg, hogyan halad végig az autó a 6 munkafázison:</p>
+            <div style="margin-top: 8px;">
+                <button type="button" id="processBtn" class="btn btn-blue">Következő fázis (1 / 6)</button>
+                <button type="button" id="tipBtn" class="btn btn-gray">Karbantartási tanácsok</button>
+            </div>
+
+            <div class="process-frame">
+                <div id="processBar">1 / 6 (17%)</div>
+            </div>
+            <p id="statusDescription"><strong>Aktuális fázis:</strong> Előzetes időpont-egyeztetés online vagy telefonon.</p>
+
+            <div id="tipBox">
+                <p><strong>Olajcsere:</strong> Városi használat mellett érdemes 10–12 ezer kilométerenként motorolajat cserélni.</p>
+                <p style="margin-top: 6px;"><strong>Guminyomás:</strong> Havonta egyszer ellenőrizd a keréknyomást a pontos úttartás és az egyenletes gumikopás érdekében.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer id="footer">
+        <p>&copy; 2026 Sajó Autószerviz | <a href="idopont.html" style="color: #93c5fd;">Tovább az időpontfoglaláshoz</a></p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

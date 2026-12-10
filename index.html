@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sajó Autószerviz – Szerviz és Autókozmetika</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .opening-hours-bar {
+            background-color: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 14px 20px;
+            margin: 20px 0;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 10px;
+            font-size: 0.95rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header id="header">
+        <h1>Sajó Autószerviz</h1>
+        <p>Általános autószerviz, diagnosztika és autókozmetika Miskolcon</p>
+        <nav id="menu">
+            <ul>
+                <li><a href="index.html" class="active">Főoldal</a></li>
+                <li><a href="arak.html">Szolgáltatások &amp; Árak</a></li>
+                <li><a href="folyamat.html">Szervizmenet</a></li>
+                <li><a href="idopont.html">Időpontfoglalás</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="content">
+        <img src="images/hero.jpg" alt="Sajó Autószerviz műhely" class="hero-img">
+
+        <div id="welcomeBox">
+            <h2>Üdvözlünk a <span style="color: #2563eb;">Sajó Autószerviz</span> oldalán!</h2>
+            <p id="introText" style="margin-top: 8px;">
+                Miskolci műhelyünkben márkafüggetlen időszakos szervizeléssel, számítógépes hibakód-kiolvasással,
+                valamint külső-belső autókozmetikával várjuk ügyfeleinket.
+            </p>
+            <div style="margin-top: 12px;">
+                <button type="button" id="promoBtn" class="btn btn-blue">Aktuális kedvezmény</button>
+                <button type="button" id="highlightBtn" class="btn btn-gray">Fontos infók kiemelése</button>
+            </div>
+        </div>
+
+        <div class="opening-hours-bar">
+            <span><strong>Cím:</strong> 3527 Miskolc, Sajószigeti út 14.</span>
+            <span><strong>Nyitvatartás:</strong> H–P: 08:00 – 17:00</span>
+            <span><strong>Telefon:</strong> +36 30 412 8890</span>
+        </div>
+
+        <h2 class="title">Szolgáltatásaink</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="images/szerviz.jpg" alt="Időszakos szerviz">
+                <span class="badge">Karbantartás</span>
+                <h3>Időszakos Szerviz</h3>
+                <p>Olaj- és szűrőcserék, fékbetét és féktárcsa csere, valamint futómű-átvizsgálás gyári minőségű alkatrészekkel.</p>
+                <p style="margin-top: 8px;"><a href="arak.html" class="text-link">Árlista megtekintése &rarr;</a></p>
+            </div>
+
+            <div class="card">
+                <img src="images/diagnosztika.jpg" alt="Motordiagnosztika">
+                <span class="badge">Elektronika</span>
+                <h3>Motordiagnosztika</h3>
+                <p>Hibakódok kiolvasása és törlése, akkumulátor- és töltésellenőrzés, valamint műszaki vizsgára való felkészítés.</p>
+                <p style="margin-top: 8px;"><a href="folyamat.html" class="text-link">Hogyan zajlik a vizsgálat? &rarr;</a></p>
+            </div>
+
+            <div class="card">
+                <img src="images/kozmetika.jpg" alt="Autókozmetika">
+                <span class="badge">Tisztítás</span>
+                <h3>Autókozmetika</h3>
+                <p>Kézi külső mosás, belső porszívózás, kárpittisztítás és kíméletes gépi polírozás.</p>
+                <p style="margin-top: 8px;"><a href="idopont.html" class="text-link">Időpontfoglalás &rarr;</a></p>
+            </div>
+        </div>
+
+        <h2 class="title">Miért válassz minket?</h2>
+        <ul class="bullet-list">
+            <li><strong>Előre egyeztetett árak:</strong> minden javítás előtt pontos árajánlatot adunk, nincsenek rejtett költségek.</li>
+            <li><strong>Rövid határidők:</strong> a legtöbb időszakos szervizt és kozmetikát még aznap elkészítjük.</li>
+            <li><strong>Garancia az elvégzett munkára:</strong> minden beépített alkatrészre és munkadíjra garanciát vállalunk.</li>
+        </ul>
+        <p>Az időszakos karbantartás fontosságáról a <a href="https://hu.wikipedia.org/wiki/G%C3%A9pj%C3%A1rm%C5%B1" target="_blank" class="text-link">Wikipédia gépjármű szócikkében</a> is olvashatsz.</p>
+
+        <h2 class="title" style="margin-top: 28px;">Ügyfélvélemények</h2>
+        <div class="card">
+            <p>Jártál már nálunk? Írd meg röviden a véleményed:</p>
+            <div class="field-group" style="margin-top: 10px;">
+                <label for="reviewName" class="field-label">Neved:</label>
+                <input type="text" id="reviewName" placeholder="Pl. Nagy Tamás">
+            </div>
+            <div class="field-group">
+                <label for="reviewText" class="field-label">Véleményed:</label>
+                <input type="text" id="reviewText" placeholder="Pl. Gyors és pontos olajcsere, korrekt áron.">
+            </div>
+            <button type="button" id="reviewBtn" class="btn btn-blue">Vélemény hozzáadása</button>
+
+            <div id="reviewList">
+                <div class="review-row">
+                    <strong>Varga Zoltán:</strong> <span>Korrekt, gyors kiszolgálás, az időpontot percre pontosan tartották.</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer id="footer">
+        <p>&copy; 2026 Sajó Autószerviz – Minden jog fenntartva.</p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
